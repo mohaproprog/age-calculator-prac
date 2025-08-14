@@ -1,0 +1,106 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    height: 100vh;
+    background-image: linear-gradient(280deg,#414caf,#843834);
+    display: flex;
+    justify-content: center;
+}
+
+.container{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    gap: 3%;
+}
+
+.container  h1{
+    font-size: 50px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.container h1 span{
+    color: #28f503;
+}
+
+.inputBox{
+    background: rgba(255, 255, 255, 0.2); /* semi-transparent */
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px); /* for Safari */
+    display: flex;
+    align-items: center;
+    padding:15px  100px;
+    border-radius: 10px;
+
+}
+.inputBox input{
+    margin-right: 80px;
+    padding: 10px 30px;
+    font-size: 20px;
+    border-radius: 10px;
+    border: none;
+    position: relative;
+
+}
+.inputBox input::-webkit-calendar-picker-indicator{
+    position: absolute;
+    width: auto;
+    height: auto;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-size: 30px;
+    background-position: calc(100%);
+    cursor: pointer;
+}
+
+
+.inputBox button{
+    padding: 10px 15px;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+    background: #28f503;
+    font-size: 20px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: #100f0f;
+}
+
+.resultInput{
+    font-size: 20px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: #fff;
+}
+.resultInput span{
+    color: #28f503;
+
+}
+
+@media(max-width:900px){
+    .container h1{
+        font-size: 30px;
+    }
+    .inputBox{
+        padding: 5px;
+    }
+    .inputBox input::-webkit-calendar-picker-indicator{
+        background-size: 25px;
+
+    }
+    .inputBox input{
+        background-size: 10px;
+    }
+    .inputBox button{
+        font-size: 16px;
+    }
+    .resultInput{
+        font-size: 20px;
+    }
+}
